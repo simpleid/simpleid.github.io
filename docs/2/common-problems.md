@@ -34,6 +34,6 @@ otp:
 
 2. You will now be able to [log into SimpleID](/docs/2/login) without the verification code.
 
-3. Go to the Dashboard and click the **Disable** button to disable login verification.
+3. Go to the Dashboard and in the **My authentication methods** box, under **Authenticator app**, click the **Disable** button to disable login verification.
 
 4. Remember to remove the lines you have added in the identity file.
