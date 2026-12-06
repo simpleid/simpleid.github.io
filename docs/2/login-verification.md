@@ -43,7 +43,7 @@ For WebAuthn-based authentication, you will need a physical security key such as
 1. Login verification is implemented in [authentication scheme modules](/docs/2/auth-schemes).  For TOTP-based login verification this is
    `SimpleID\Auth\OTPAuthSchemeModule`.  To enable this module, open the `config.php` file and add the appropriate module names under `modules`.
 2. [Log in to SimpleID](/docs/2/login)
-3. From the **My Profile** page, go to the **Login Verification** box, then click **Enable**.
+3. From the **Dashboard** page, go to the **My authentication methods** box, click **Add**, then **Authenticator app**.
 4. Enter the key shown on the page into your device.  If your device supports scanning QR codes, you can also scan the QR code shown.
 5. Enter the 6 digit verification code shown on your device and click **Verify**.
 6. If shown, save the [recovery codes](#recovery-codes) in a same place.
@@ -55,7 +55,7 @@ Login verification is then enabled.  Every time you attempt to log in using this
 1. Login verification is implemented in [authentication scheme modules](/docs/2/auth-schemes).  For WebAuthn-based login verification this is
    `SimpleID\Auth\WebAuthnAuthSchemeModule`.  To enable this module, open the `config.php` file and add the appropriate module names under `modules`.
 2. [Log in to SimpleID](/docs/2/login)
-3. From the **My Profile** page, go to the **Passkeys and security keys** box, then click **Add**.
+3. From the **Dashboard** page, go to the **My authentication methods** box, click **Add**, then **Passkey or security key**.
 4. Enter a user-friendly name for the key, then click **Add security key**.
 5. Follow the instructions on your device and insert your security key.
 6. If shown, save the [recovery codes](#recovery-codes) in a same place.
@@ -65,7 +65,7 @@ Login verification is then enabled.  Every time you attempt to log in using this
 ## How to disable
 
 1. [Log in to SimpleID](/docs/2/login)
-2. From the **My Profile** page, go to the **Login Verification** box, then click **Disable**.
+2. From the **Dashboard** page, go to the **My authentication methods** box, under **Authenticator app**, click the **Disable** button.
 
 ## Recovery codes {#recovery-codes}
 
@@ -79,4 +79,4 @@ To use a recovery code:
 2. Enter one of the recovery codes you have saved, and click **Verify**.
 3. If successful, you will be logged in normally.  Once a recovery code has been used it cannot be used again.
 
-If you have lost your recovery codes or have used all of them up, you can regenerate the recovery codes by going to the **Dashboard**, then the **Recovery codes** box, then click **Reset**.
+If you have lost your recovery codes or have used all of them up, you can regenerate the recovery codes by going to the **Dashboard**, go to the **My authentication methods** box, under **Recovery codes**, click **Reset**.
