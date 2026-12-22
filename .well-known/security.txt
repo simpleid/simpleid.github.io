@@ -1,0 +1,5 @@
+# Please see https://securitytxt.org/ for details of the specification of this file
+Contact: https://github.com/simpleid/simpleid/security/advisories/new
+Expires: 2035-12-31T12:59:00.000Z
+Preferred-Languages: en
+Policy: https://raw.githubusercontent.com/simpleid/simpleid/refs/heads/master/SECURITY.md
