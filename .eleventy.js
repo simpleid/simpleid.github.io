@@ -25,6 +25,7 @@ module.exports = function(conf) {
     });
 
     // Copy
+    conf.addPassthroughCopy('.well-known');
     conf.addPassthroughCopy('CNAME');
     conf.addPassthroughCopy('robots.txt');
     conf.addPassthroughCopy('assets/files');
